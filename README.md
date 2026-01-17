@@ -18,7 +18,8 @@
 ---
 
 本文以 x6p 为例，关于 x7u 解锁，这里有一些资料，由于我没有该机型，暂不提供更详细的指导。
-[X7U 解锁资料备份 (Google Drive)](https://drive.google.com/file/d/1Wnkcm6HvBuT5AQvYedfRMFfjuJ3MwAUf/view?usp=drive_link)
+[X7U 解锁资料备份 (Google Drive)](https://drive.google.com/file/d/1Wnkcm6HvBuT5AQvYedfRMFfjuJ3MwAUf/view?usp=drive_link) （已失效）
+你可以在QQ交流群 982792047 找到资源和帮助
 
 *原作者酷安 @科技亮仔。由于酷安大量优质帖子无法在浏览器中搜索到，为了方便各位机友检索，故转载至 Github，感谢原作者对机圈做出的贡献。*
 
@@ -36,7 +37,7 @@
 * **手，脑子，一根十分好用的数据线**，还有一部需要解锁的手机，最后就是一台电脑
 
 教程中需要准备的文件：**OPLUS EDL TOOL 高通工具箱**
-需要的文件都在这：[点击下载 (蓝奏云)](https://www.ilanzou.com/s/rGUNAZq5)
+需要的文件都在这：[点击下载 (蓝奏云)](https://www.ilanzou.com/s/rGUNAZq5) 这个链接里可以找到几乎所有可解机型所需的文件
 
 接下来正文开始
 --------------------------------------------分割线
